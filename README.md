@@ -68,8 +68,6 @@ Boot your services across three separate terminal instances to see the autonomou
   python -c "from database.setup_db import simulate_schema_change; simulate_schema_change()"
   ```
 
-Once running, navigate your web browser to `http://127.0.0.1:8000` to witness your documentation portal dynamically redraw and adjust its endpoint configurations within seconds of a database change!
-
 ---
 
 ## 📄 License
